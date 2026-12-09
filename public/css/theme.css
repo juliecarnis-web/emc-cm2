@@ -1,0 +1,28 @@
+/* ═════════════════════════════════════════════════════════════════════
+   THÈME DE LA MATIÈRE — le seul fichier qui change d'une application à l'autre
+   (avec assets/logo.png, assets/favicon.png et le nom dans index.html).
+   Calcul mental : noir #141414.  Étude de la langue : bleu roi #2855a6.  Orthographe : vert #33702a.
+   Lecture-compréhension : orange #c4520a.  Histoire : bleu marine #1f3f75.
+   EMC : gris clair, la couleur de la matière dans la classe. Le gris clair #d9dbde sert de fond et de décor ;
+   un gris anthracite #50565d porte les boutons et les textes en couleur (texte blanc dessus : 7,4:1 ; un texte blanc
+   sur gris clair ne serait pas lisible).
+   ═════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --subject: #50565d;       /* gris anthracite : boutons, puces, bordures fortes (lisible avec un texte blanc) */
+  --subject-soft: #eceef0;  /* gris très clair : sélections, encadrés */
+  --subject-ink: #33383d;   /* texte coloré sur fond clair */
+  --accent-2: #d9dbde;      /* GRIS CLAIR, couleur de l'EMC dans la classe : décor (bandeaux, ombres, cartes) */
+  --shadow: 5px 5px 0 var(--accent-2);
+}
+
+/* Logo de la matière (en-tête, accueil, TNI) */
+.logo { background-image: url('../assets/logo.png'); }
+.hero .logo { aspect-ratio: 560 / 412; }
+.brand .logo { width: 62px; height: 46px; }
+.ftop .logo { width: 72px; height: 54px; }
+.hero { grid-template-columns: 260px 1fr; }
+.hero .logo { max-width: 260px; }
+@media (max-width: 860px) { .hero { grid-template-columns: 1fr; } }
+/* Bandeau gris clair sous l'en-tête et autour des cartes de notion */
+.site-header { border-bottom: 6px solid var(--accent-2); }

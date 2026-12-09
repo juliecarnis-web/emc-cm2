@@ -1,0 +1,1202 @@
+[
+ {
+  "ligne": 2,
+  "question": "Qu’est-ce qu’un conflit ?",
+  "answer": 1,
+  "feedback": "Un conflit est un désaccord. Il peut se régler sans violence.",
+  "options": [
+   "Un désaccord entre plusieurs personnes",
+   "Une émotion toujours agréable",
+   "Un accord entre amis",
+   "Une punition décidée par un adulte"
+  ]
+ },
+ {
+  "ligne": 3,
+  "question": "Quelle phrase décrit une émotion ?",
+  "answer": 2,
+  "feedback": "La tristesse est une émotion : elle exprime ce que l’on ressent.",
+  "options": [
+   "Je me sens triste après cette dispute.",
+   "Je dois ranger mon sac.",
+   "Tu as déplacé mon cahier.",
+   "Nous avons trouvé un accord."
+  ]
+ },
+ {
+  "ligne": 4,
+  "question": "Dans un message clair, que raconte-t-on ?",
+  "answer": 3,
+  "feedback": "Un message clair s’appuie sur un comportement précis, sans insulte ni jugement.",
+  "options": [
+   "Les défauts de l’autre",
+   "Un fait précis sans juger la personne",
+   "Toutes les disputes de l’année",
+   "Ce que tous les camarades pensent"
+  ]
+ },
+ {
+  "ligne": 5,
+  "question": "À quoi sert la question « As-tu compris ? » ?",
+  "answer": 4,
+  "feedback": "Vérifier la compréhension est la cinquième étape du message clair.",
+  "options": [
+   "À prouver qu’on a raison",
+   "À empêcher l’autre de parler",
+   "À vérifier que le message a été compris",
+   "À forcer l’autre à s’excuser"
+  ]
+ },
+ {
+  "ligne": 6,
+  "question": "Que signifie « besoin » dans cette leçon ?",
+  "answer": 1,
+  "feedback": "Un besoin exprime ce qui est important pour être respecté.",
+  "options": [
+   "Ce qui est important pour se sentir bien et respecté",
+   "Une accusation contre un camarade",
+   "Une émotion comme la colère",
+   "Une punition donnée après un conflit"
+  ]
+ },
+ {
+  "ligne": 7,
+  "question": "Qu’est-ce qu’un accord ?",
+  "answer": 2,
+  "feedback": "Un accord se construit ensemble : les personnes concernées acceptent la solution.",
+  "options": [
+   "Une solution acceptée par les personnes concernées",
+   "Une solution imposée par le plus fort",
+   "Une menace qui fait taire l’autre",
+   "Une décision prise sans écouter"
+  ]
+ },
+ {
+  "ligne": 8,
+  "question": "Pourquoi vaut-il mieux attendre de se calmer avant de parler si l’on est très en colère ?",
+  "answer": 3,
+  "feedback": "Retrouver son calme aide à formuler un message clair ; il faut ensuite revenir parler.",
+  "options": [
+   "Pour obliger l’autre à venir s’excuser",
+   "Pour éviter de crier ou de dire des paroles blessantes",
+   "Pour ne plus jamais évoquer le conflit",
+   "Pour laisser le problème s’aggraver"
+  ]
+ },
+ {
+  "ligne": 9,
+  "question": "Pourquoi éviter de dire « Tu fais toujours exprès » ?",
+  "answer": 4,
+  "feedback": "Les mots « toujours » et les accusations généralisent au lieu de décrire un fait.",
+  "options": [
+   "Parce que cela exprime seulement un besoin",
+   "Parce que cela vérifie la compréhension",
+   "Parce que cela juge l’autre et risque d’aggraver le conflit",
+   "Parce que cela décrit un événement précis"
+  ]
+ },
+ {
+  "ligne": 10,
+  "question": "Après avoir raconté un fait précis, que peut-on exprimer ?",
+  "answer": 1,
+  "feedback": "Le message clair permet de dire ce que l’on a ressenti et ce dont on a besoin.",
+  "options": [
+   "Son émotion puis son besoin",
+   "Une menace puis une insulte",
+   "Une liste des défauts de l’autre",
+   "Une punition imposée au groupe"
+  ]
+ },
+ {
+  "ligne": 11,
+  "question": "Pourquoi faut-il écouter la réponse de l’autre ?",
+  "answer": 2,
+  "feedback": "L’écoute permet de comprendre l’autre et de rechercher un accord.",
+  "options": [
+   "Pour comprendre son point de vue et chercher une solution",
+   "Pour préparer une nouvelle accusation",
+   "Pour l’interrompre dès qu’il parle",
+   "Pour décider seul de la réparation"
+  ]
+ },
+ {
+  "ligne": 12,
+  "question": "À quoi peut servir une réparation ?",
+  "answer": 3,
+  "feedback": "Présenter des excuses ou remplacer un objet abîmé peut aider à résoudre le conflit.",
+  "options": [
+   "À faire oublier les faits sans en parler",
+   "À réparer les conséquences et à retrouver une relation apaisée",
+   "À humilier la personne qui a commis une erreur",
+   "À remplacer l’écoute par une punition"
+  ]
+ },
+ {
+  "ligne": 13,
+  "question": "Que faire si une dispute devient violente ?",
+  "answer": 4,
+  "feedback": "La sécurité passe d’abord : un adulte peut intervenir si le conflit devient violent.",
+  "options": [
+   "Se placer au milieu des élèves qui se battent",
+   "Attendre sans rien dire quoi qu’il arrive",
+   "Demander rapidement l’aide d’un adulte",
+   "Répondre par des coups"
+  ]
+ },
+ {
+  "ligne": 14,
+  "question": "Léo prend le ballon pendant le tour d’Inès. Quelle phrase décrit un fait sans juger ?",
+  "answer": 1,
+  "feedback": "Un fait décrit ce qui s’est passé, sans étiquette sur la personnalité de l’autre.",
+  "options": [
+   "« Tu as pris le ballon alors que c’était mon tour. »",
+   "« Tu es vraiment égoïste ! »",
+   "« Tu ne respectes jamais personne ! »",
+   "« Tout le monde sait que tu es méchant ! »"
+  ]
+ },
+ {
+  "ligne": 15,
+  "question": "Maya trouve sa règle cassée sur la table de Tom. Quelle formulation convient à un message clair ?",
+  "answer": 2,
+  "feedback": "On décrit ce que l’on sait. Trouver la règle sur une table ne prouve pas une intention.",
+  "options": [
+   "« J’ai retrouvé ma règle cassée sur ta table. »",
+   "« Tu casses toujours les affaires des autres ! »",
+   "« Tu es forcément responsable de tout ! »",
+   "« Tu fais exprès de m’énerver ! »"
+  ]
+ },
+ {
+  "ligne": 16,
+  "question": "Un camarade se moque de ton dessin devant la classe. Quelle phrase exprime un besoin ?",
+  "answer": 3,
+  "feedback": "Le besoin dit ce que l’on souhaite pour se sentir respecté, sans menacer.",
+  "options": [
+   "« Je vais me moquer de toi aussi. »",
+   "« J’ai besoin que tu respectes mon travail. »",
+   "« Tu es méchant avec tout le monde. »",
+   "« Tu as toujours été comme ça. »"
+  ]
+ },
+ {
+  "ligne": 17,
+  "question": "Deux élèves se disputent et se poussent pendant un match. Que doit faire un témoin en priorité ?",
+  "answer": 4,
+  "feedback": "Dans une situation violente, demander l’aide d’un adulte est plus sûr que s’interposer.",
+  "options": [
+   "Les pousser pour les séparer",
+   "Partir et ne prévenir personne",
+   "Chercher rapidement l’aide d’un adulte",
+   "Crier plus fort qu’eux"
+  ]
+ },
+ {
+  "ligne": 18,
+  "question": "Un élève a abîmé par accident l’affiche d’un groupe. Quelle solution tient compte de chacun ?",
+  "answer": 1,
+  "feedback": "Les excuses peuvent être utiles, mais réparer les conséquences aide aussi à trouver un accord.",
+  "options": [
+   "Reconnaître l’accident, présenter des excuses et aider à réparer",
+   "Dire que des excuses suffisent forcément à tout le monde",
+   "Accuser l’élève d’avoir agi exprès",
+   "Refuser d’écouter l’élève dont le travail est abîmé"
+  ]
+ },
+ {
+  "ligne": 19,
+  "question": "Quelle affirmation sur les messages clairs est correcte ?",
+  "answer": 2,
+  "feedback": "Un message clair cherche la compréhension et une solution ; il n’est pas une accusation.",
+  "options": [
+   "Ils servent à expliquer un problème sans agresser.",
+   "Ils servent à désigner publiquement un coupable.",
+   "Ils obligent l’autre à être d’accord immédiatement.",
+   "Ils remplacent toujours l’aide des adultes."
+  ]
+ },
+ {
+  "ligne": 20,
+  "question": "Si deux élèves ne sont pas d’accord, que signifie confronter leurs points de vue ?",
+  "answer": 3,
+  "feedback": "Confronter les avis consiste à écouter, comparer et reformuler sans déformer.",
+  "options": [
+   "Faire changer d’avis l’autre sans l’écouter",
+   "Comparer leurs idées et arguments en respectant chacun",
+   "Choisir immédiatement celui qui parle le plus fort",
+   "Décider que l’un a forcément entièrement tort"
+  ]
+ },
+ {
+  "ligne": 21,
+  "question": "Quelle suite respecte le mieux les étapes d’un message clair ?",
+  "answer": 4,
+  "feedback": "Les six étapes aident à parler calmement et à rechercher ensemble une solution juste.",
+  "options": [
+   "Exprimer sa colère, punir, raconter les faits, écouter",
+   "Demander réparation, juger, se moquer, conclure",
+   "Annoncer, décrire les faits, exprimer émotion et besoin, vérifier, chercher une réparation",
+   "Accuser, menacer, exiger des excuses, partir"
+  ]
+ },
+ {
+  "ligne": 22,
+  "question": "Qu’est-ce qu’un droit ?",
+  "answer": 1,
+  "feedback": "Un droit protège chaque enfant : il n’est pas une récompense.",
+  "options": [
+   "Ce qui est permis ou garanti pour protéger chacun",
+   "Une récompense pour les enfants obéissants",
+   "Une règle réservée aux adultes",
+   "Un avantage accordé seulement aux délégués"
+  ]
+ },
+ {
+  "ligne": 23,
+  "question": "Qu’est-ce qu’un devoir ?",
+  "answer": 2,
+  "feedback": "Un devoir est une responsabilité envers les autres et la vie collective.",
+  "options": [
+   "Ce que l’on fait seulement quand on en a envie",
+   "Ce que l’on doit faire pour respecter les autres et les règles",
+   "Un privilège accordé aux meilleurs élèves",
+   "Une décision que seuls les adultes doivent prendre"
+  ]
+ },
+ {
+  "ligne": 24,
+  "question": "Quels enfants ont des droits fondamentaux ?",
+  "answer": 3,
+  "feedback": "Tous les enfants ont les mêmes droits, même lorsqu’ils commettent une erreur.",
+  "options": [
+   "Seulement ceux qui ont de bonnes notes",
+   "Seulement ceux qui respectent toujours les règles",
+   "Tous les enfants, sans distinction",
+   "Seulement ceux qui sont élus délégués"
+  ]
+ },
+ {
+  "ligne": 25,
+  "question": "Qu’est-ce qu’une institution ?",
+  "answer": 4,
+  "feedback": "La mairie, le Parlement ou la justice sont des institutions.",
+  "options": [
+   "Un groupe de camarades qui joue ensemble",
+   "Une règle inventée par une classe",
+   "Une récompense donnée à un citoyen",
+   "Une organisation qui participe au fonctionnement de la société"
+  ]
+ },
+ {
+  "ligne": 26,
+  "question": "Que signifie la laïcité dans la leçon ?",
+  "answer": 1,
+  "feedback": "La laïcité protège la liberté de conscience de chacun.",
+  "options": [
+   "La liberté de croire, de ne pas croire ou de changer de conviction",
+   "L’obligation de partager la même croyance",
+   "L’interdiction de réfléchir aux croyances",
+   "Le droit d’imposer ses convictions aux autres"
+  ]
+ },
+ {
+  "ligne": 27,
+  "question": "Qu’est-ce que le harcèlement ?",
+  "answer": 2,
+  "feedback": "Le harcèlement se distingue d’un simple désaccord par la répétition des violences.",
+  "options": [
+   "Un désaccord ponctuel entre deux camarades",
+   "Des violences ou humiliations répétées contre une personne",
+   "Une erreur réparée immédiatement",
+   "Une discussion où chacun donne son avis"
+  ]
+ },
+ {
+  "ligne": 28,
+  "question": "Pourquoi existe-t-il des règles et des lois ?",
+  "answer": 3,
+  "feedback": "Les règles et les lois protègent chacun et aident à vivre ensemble.",
+  "options": [
+   "Pour empêcher tous les élèves de donner leur avis",
+   "Pour permettre à une personne de décider de tout",
+   "Pour protéger les personnes et organiser la vie collective",
+   "Pour supprimer les droits de ceux qui se trompent"
+  ]
+ },
+ {
+  "ligne": 29,
+  "question": "Pourquoi un vote doit-il être libre et secret ?",
+  "answer": 4,
+  "feedback": "Le secret et la liberté du vote permettent un choix personnel sans pression.",
+  "options": [
+   "Pour que les candidats sachent qui vote pour eux",
+   "Pour que les élèves puissent voter plusieurs fois",
+   "Pour que l’enseignant choisisse à la place des élèves",
+   "Pour que chacun choisisse sans pression et puisse garder son choix pour lui"
+  ]
+ },
+ {
+  "ligne": 30,
+  "question": "Pourquoi faut-il respecter les droits des autres ?",
+  "answer": 1,
+  "feedback": "Avoir des droits va avec le devoir de respecter ceux des autres.",
+  "options": [
+   "Parce que chacun doit pouvoir bénéficier des mêmes protections",
+   "Parce que seuls les adultes ont des devoirs",
+   "Parce que les droits disparaissent après une erreur",
+   "Parce que cela empêche toute discussion"
+  ]
+ },
+ {
+  "ligne": 31,
+  "question": "Quel est le rôle d’une élection ?",
+  "answer": 2,
+  "feedback": "Une élection permet de désigner des représentants par le vote.",
+  "options": [
+   "Récompenser les élèves qui travaillent le mieux",
+   "Choisir des représentants par un vote",
+   "Permettre à un candidat de choisir seul",
+   "Supprimer les débats entre élèves"
+  ]
+ },
+ {
+  "ligne": 32,
+  "question": "Que signifie le droit d’un enfant à être écouté ?",
+  "answer": 3,
+  "feedback": "Être écouté permet de participer, sans imposer systématiquement son choix.",
+  "options": [
+   "Obtenir toujours la décision qu’il préfère",
+   "Décider seul de toutes les règles",
+   "Pouvoir exprimer son avis sur ce qui le concerne",
+   "Empêcher les adultes de prendre des décisions"
+  ]
+ },
+ {
+  "ligne": 33,
+  "question": "Pourquoi faut-il alerter un adulte face au harcèlement ?",
+  "answer": 4,
+  "feedback": "Soutenir la victime et prévenir un adulte sont des réactions adaptées.",
+  "options": [
+   "Pour laisser la victime régler seule le problème",
+   "Pour éviter de parler des faits",
+   "Pour punir immédiatement tous les témoins",
+   "Pour aider à protéger la victime et à faire cesser les violences"
+  ]
+ },
+ {
+  "ligne": 34,
+  "question": "Pendant une élection, Sofia promet des bonbons à ceux qui votent pour elle. Quel est le problème ?",
+  "answer": 1,
+  "feedback": "Une promesse de récompense peut influencer le choix des électeurs.",
+  "options": [
+   "Elle essaie d’influencer le vote par une récompense",
+   "Elle protège le secret du vote",
+   "Elle permet à chacun de choisir librement",
+   "Elle respecte mieux les idées des autres candidats"
+  ]
+ },
+ {
+  "ligne": 35,
+  "question": "Des élèves proposent des jeux et des bancs pour la cour. Quel droit exercent-ils ?",
+  "answer": 2,
+  "feedback": "Les élèves peuvent proposer des idées pour améliorer leur cadre de vie.",
+  "options": [
+   "Le droit de décider seuls du recrutement des enseignants",
+   "Le droit de participer et de donner leur avis",
+   "Le droit de supprimer les règles de l’école",
+   "Le droit d’interdire les autres propositions"
+  ]
+ },
+ {
+  "ligne": 36,
+  "question": "Un camarade dit : « À l’école, tout le monde doit avoir les mêmes croyances. » Quelle réponse convient ?",
+  "answer": 3,
+  "feedback": "La laïcité garantit la liberté de conscience et protège contre les pressions.",
+  "options": [
+   "L’école impose une croyance à tous les élèves",
+   "Seuls les adultes ont une liberté de conscience",
+   "Chacun est libre de croire ou de ne pas croire, dans le respect des autres",
+   "Il faut exclure ceux qui pensent différemment"
+  ]
+ },
+ {
+  "ligne": 37,
+  "question": "Noam subit des moqueries répétées. Que devrait faire Élise, qui en est témoin ?",
+  "answer": 4,
+  "feedback": "Un témoin peut soutenir la victime, expliquer les faits et demander de l’aide.",
+  "options": [
+   "Rire avec le groupe pour ne pas être visée",
+   "Menacer les élèves et se battre avec eux",
+   "Promettre de garder les violences secrètes",
+   "Rester près de Noam et prévenir rapidement un adulte de confiance"
+  ]
+ },
+ {
+  "ligne": 38,
+  "question": "Hugo a abîmé un livre de la bibliothèque. Quelle réaction respecte ses droits et ses devoirs ?",
+  "answer": 1,
+  "feedback": "Une sanction ou une réparation peut être justifiée, mais les droits fondamentaux demeurent.",
+  "options": [
+   "Reconnaître son geste, réparer si possible et accepter une conséquence adaptée",
+   "Lui interdire définitivement toutes les activités scolaires",
+   "Lui retirer son droit à l’éducation",
+   "Faire comme si aucun livre n’avait été abîmé"
+  ]
+ },
+ {
+  "ligne": 39,
+  "question": "Un enfant qui désobéit perd-il ses droits fondamentaux ?",
+  "answer": 2,
+  "feedback": "Une faute peut entraîner une conséquence adaptée, jamais la suppression des droits fondamentaux.",
+  "options": [
+   "Oui, tous ses droits peuvent être supprimés",
+   "Non, il garde ses droits même s’il peut être sanctionné",
+   "Oui, si les autres élèves votent pour cela",
+   "Oui, dès qu’un adulte est mécontent"
+  ]
+ },
+ {
+  "ligne": 40,
+  "question": "Quel comportement respecte la liberté d’expression ?",
+  "answer": 3,
+  "feedback": "Exprimer son opinion est un droit qui s’exerce dans le respect d’autrui.",
+  "options": [
+   "Dire tout ce que l’on veut, même pour blesser",
+   "Interrompre chaque avis différent",
+   "Donner son avis sans humilier ni empêcher les autres de parler",
+   "Refuser aux autres le droit de répondre"
+  ]
+ },
+ {
+  "ligne": 41,
+  "question": "Lors d’une élection, Sami montre volontairement son bulletin. Quelle règle essentielle faut-il lui rappeler ?",
+  "answer": 4,
+  "feedback": "Le secret du vote protège le choix de chacun ; montrer son bulletin ne doit pas devenir une obligation.",
+  "options": [
+   "Tous les élèves doivent montrer leur bulletin",
+   "Un candidat peut imposer le choix des électeurs",
+   "Un vote n’est valable que si le délégué le regarde",
+   "Le vote doit rester secret et chacun doit pouvoir choisir sans pression"
+  ]
+ },
+ {
+  "ligne": 42,
+  "question": "Que signifie l’égalité entre les personnes ?",
+  "answer": 1,
+  "feedback": "L’égalité signifie avoir les mêmes droits, même lorsque nos goûts et nos besoins sont différents.",
+  "options": [
+   "Toutes les personnes possèdent les mêmes droits",
+   "Toutes les personnes ont les mêmes goûts",
+   "Toutes les personnes doivent faire la même activité",
+   "Toutes les personnes reçoivent toujours le même objet"
+  ]
+ },
+ {
+  "ligne": 43,
+  "question": "Qu’est-ce qu’une différence ?",
+  "answer": 2,
+  "feedback": "Une différence est une caractéristique, pas un défaut ni une raison d’exclure.",
+  "options": [
+   "Une caractéristique qui distingue une personne d’une autre",
+   "Un défaut qui empêche de participer",
+   "Une raison d’exclure un camarade",
+   "Une preuve qu’une personne a moins de droits"
+  ]
+ },
+ {
+  "ligne": 44,
+  "question": "Qu’appelle-t-on un stéréotype ?",
+  "answer": 3,
+  "feedback": "Un stéréotype généralise une idée à tout un groupe sans tenir compte des personnes.",
+  "options": [
+   "Un fait vérifié sur chaque individu",
+   "Une idée toute faite sur un groupe de personnes",
+   "Une règle décidée en classe",
+   "Une aide pour participer à une activité"
+  ]
+ },
+ {
+  "ligne": 45,
+  "question": "Qu’est-ce qu’un préjugé ?",
+  "answer": 4,
+  "feedback": "Un préjugé est un jugement porté avant de connaître réellement la personne.",
+  "options": [
+   "Une solution qui aide tout le monde",
+   "Une décision prise après avoir vérifié les faits",
+   "Un jugement sur quelqu’un sans vraiment le connaître",
+   "Une différence entre deux personnes"
+  ]
+ },
+ {
+  "ligne": 46,
+  "question": "Qu’est-ce qu’une discrimination ?",
+  "answer": 1,
+  "feedback": "Une discrimination est un traitement injuste lié à une caractéristique réelle ou supposée.",
+  "options": [
+   "Traiter quelqu’un moins bien à cause de ce qu’il est ou de ce que l’on pense de lui",
+   "Ne pas être d’accord avec un camarade",
+   "Constater que deux élèves sont différents",
+   "Proposer une activité ouverte à tous"
+  ]
+ },
+ {
+  "ligne": 47,
+  "question": "Que signifie « inclure » une personne ?",
+  "answer": 2,
+  "feedback": "Inclure, c’est permettre à chacun de prendre part à la vie du groupe.",
+  "options": [
+   "Lui permettre de participer malgré ses différences",
+   "Lui demander de rester à l’écart",
+   "Lui donner automatiquement toutes les récompenses",
+   "Lui imposer les mêmes goûts que les autres"
+  ]
+ },
+ {
+  "ligne": 48,
+  "question": "Pourquoi les filles et les garçons peuvent-ils choisir les mêmes activités ?",
+  "answer": 3,
+  "feedback": "L’égalité des droits permet de choisir une activité sans être limité par le fait d’être fille ou garçon.",
+  "options": [
+   "Parce que chaque activité doit être obligatoire",
+   "Parce qu’ils ont les mêmes droits",
+   "Parce que leurs goûts sont toujours identiques",
+   "Parce que les adultes doivent choisir à leur place"
+  ]
+ },
+ {
+  "ligne": 49,
+  "question": "Pourquoi l’idée « les filles ne savent pas construire de robots » est-elle dangereuse ?",
+  "answer": 4,
+  "feedback": "Un stéréotype peut entraîner un jugement injuste, puis une discrimination.",
+  "options": [
+   "Elle aide à former des équipes équilibrées",
+   "Elle décrit les capacités de chaque élève",
+   "Elle peut créer des préjugés puis conduire à une exclusion",
+   "Elle prouve que les ateliers sont difficiles"
+  ]
+ },
+ {
+  "ligne": 50,
+  "question": "Pourquoi une rampe d’accès peut-elle être nécessaire à l’école ?",
+  "answer": 1,
+  "feedback": "La rampe enlève un obstacle et permet de participer à la même activité.",
+  "options": [
+   "Pour permettre à un élève en fauteuil roulant d’accéder au même lieu que les autres",
+   "Pour lui éviter toutes les activités",
+   "Pour réserver la bibliothèque à quelques élèves",
+   "Pour lui donner davantage de droits que les autres"
+  ]
+ },
+ {
+  "ligne": 51,
+  "question": "Pourquoi un élève malvoyant peut-il recevoir un texte agrandi ?",
+  "answer": 2,
+  "feedback": "Le texte agrandi adapte le support au besoin de l’élève sans changer son droit d’apprendre.",
+  "options": [
+   "Pour accéder aux mêmes informations que ses camarades",
+   "Pour avoir moins de choses à apprendre",
+   "Pour obtenir automatiquement une meilleure note",
+   "Pour être dispensé de lecture"
+  ]
+ },
+ {
+  "ligne": 52,
+  "question": "Quel est le rôle de la fraternité et de la solidarité ?",
+  "answer": 3,
+  "feedback": "La fraternité et la solidarité encouragent à soutenir les autres et à ne laisser personne de côté.",
+  "options": [
+   "Ne s’occuper que de ses amis",
+   "Aider, respecter et inclure les autres",
+   "Écarter ceux qui ont des besoins différents",
+   "Laisser chacun se débrouiller seul"
+  ]
+ },
+ {
+  "ligne": 53,
+  "question": "Pourquoi faut-il prévenir un adulte si des discriminations se répètent ?",
+  "answer": 4,
+  "feedback": "Un adulte de confiance peut protéger la personne et aider à trouver une solution.",
+  "options": [
+   "Pour éviter d’en parler à la victime",
+   "Pour que les témoins règlent tout par la menace",
+   "Pour obtenir de l’aide et faire cesser les actes injustes",
+   "Pour que la personne exclue soit punie"
+  ]
+ },
+ {
+  "ligne": 54,
+  "question": "Dans un club, un enfant est refusé uniquement parce qu’il parle avec un accent. Que montre cette situation ?",
+  "answer": 1,
+  "feedback": "Le refus de participation à cause de l’accent est un traitement injuste : c’est une discrimination.",
+  "options": [
+   "Une discrimination fondée sur sa manière de parler",
+   "Une simple différence sans conséquence",
+   "Un aménagement pour l’aider",
+   "Une règle identique pour tous"
+  ]
+ },
+ {
+  "ligne": 55,
+  "question": "Une élève souhaite jouer au football, mais on lui dit « c’est un sport de garçons ». Quelle réponse est juste ?",
+  "answer": 2,
+  "feedback": "Filles et garçons ont les mêmes droits pour participer aux activités.",
+  "options": [
+   "Elle peut participer comme les autres élèves",
+   "Elle doit choisir un autre sport",
+   "Elle peut seulement regarder le match",
+   "Elle doit attendre l’accord de tous les garçons"
+  ]
+ },
+ {
+  "ligne": 56,
+  "question": "Lors d’un atelier, on pense que Léa ne saura pas construire un robot sans l’avoir vue travailler. Quel est le problème ?",
+  "answer": 3,
+  "feedback": "Juger les capacités de Léa sans les connaître est un préjugé.",
+  "options": [
+   "Une règle qui protège le groupe",
+   "Un préjugé sur ses capacités",
+   "Une décision basée sur ses résultats",
+   "Une preuve qu’elle manque d’expérience"
+  ]
+ },
+ {
+  "ligne": 57,
+  "question": "Milan reste seul après des moqueries sur son accent. Quelle action l’aide vraiment ?",
+  "answer": 4,
+  "feedback": "Soutenir Milan et l’inclure permet de réagir sans participer à l’exclusion.",
+  "options": [
+   "Rire avec le groupe pour ne pas être visé",
+   "Lui conseiller de ne plus parler",
+   "L’écouter, l’inviter à jouer et refuser les moqueries",
+   "Faire comme si rien ne s’était passé"
+  ]
+ },
+ {
+  "ligne": 58,
+  "question": "Une classe prépare une sortie et prévoit un parcours accessible à un élève en fauteuil roulant. Pourquoi ?",
+  "answer": 1,
+  "feedback": "L’aménagement répond à un besoin et permet la participation de tous.",
+  "options": [
+   "Pour que tous puissent participer à la sortie",
+   "Pour offrir une sortie différente uniquement à cet élève",
+   "Pour supprimer les activités des autres",
+   "Pour donner plus de droits à un seul élève"
+  ]
+ },
+ {
+  "ligne": 59,
+  "question": "Dans un jeu, un ballon sonore est proposé à un élève malvoyant. Quel est son objectif ?",
+  "answer": 2,
+  "feedback": "Le ballon sonore est un aménagement : il aide à accéder à la même activité.",
+  "options": [
+   "Lui permettre de jouer avec son équipe",
+   "Le faire gagner à chaque fois",
+   "Lui éviter de participer au jeu",
+   "Lui réserver un sport différent"
+  ]
+ },
+ {
+  "ligne": 60,
+  "question": "Un témoin entend plusieurs moqueries sur l’accent d’un camarade. Quelle conduite est la plus adaptée ?",
+  "answer": 3,
+  "feedback": "Réagir, soutenir et demander l’aide d’un adulte si nécessaire protège mieux la personne visée.",
+  "options": [
+   "Attendre que le camarade se défende seul",
+   "Refuser les moqueries, soutenir le camarade et alerter un adulte si elles continuent",
+   "Se moquer à son tour pour être accepté",
+   "Menacer les élèves qui se moquent"
+  ]
+ },
+ {
+  "ligne": 61,
+  "question": "Quelle phrase explique le mieux la différence entre égalité et traitement identique ?",
+  "answer": 4,
+  "feedback": "L’égalité concerne les droits : des moyens adaptés peuvent être nécessaires pour que chacun participe.",
+  "options": [
+   "Un aménagement donne forcément un privilège",
+   "L’égalité n’existe que si tout le monde reçoit le même matériel",
+   "Avoir les mêmes droits peut nécessiter des aides différentes selon les besoins",
+   "Être égaux oblige à avoir les mêmes besoins"
+  ]
+ },
+ {
+  "ligne": 62,
+  "question": "Que désigne l’intimité ?",
+  "answer": 1,
+  "feedback": "L’intimité concerne le corps et la vie personnelle : chacun a le droit de les protéger.",
+  "options": [
+   "Une partie de notre corps et de notre vie personnelle à protéger",
+   "Tout ce que les camarades doivent savoir",
+   "Une règle qui interdit de parler aux adultes",
+   "Une chose que chacun doit montrer aux autres"
+  ]
+ },
+ {
+  "ligne": 63,
+  "question": "Qu’est-ce qu’une limite personnelle ?",
+  "answer": 2,
+  "feedback": "Une limite personnelle dépend de ce que chacun accepte ou refuse.",
+  "options": [
+   "Une règle décidée par les camarades",
+   "Ce qu’une personne accepte ou refuse pour elle-même",
+   "Une obligation de participer à tous les jeux",
+   "Une interdiction identique pour tout le monde"
+  ]
+ },
+ {
+  "ligne": 64,
+  "question": "Que signifie consentir ?",
+  "answer": 3,
+  "feedback": "Le consentement est un accord libre, clair et lié à une action précise.",
+  "options": [
+   "Ne pas répondre à une demande",
+   "Accepter après plusieurs menaces",
+   "Donner librement et clairement son accord pour une action précise",
+   "Laisser ses amis choisir à sa place"
+  ]
+ },
+ {
+  "ligne": 65,
+  "question": "Qu’est-ce qu’un refus ?",
+  "answer": 4,
+  "feedback": "Dire non ou montrer son désaccord est un refus qui doit être respecté.",
+  "options": [
+   "Une réponse qui veut toujours dire peut-être",
+   "Une demande faite pour convaincre un ami",
+   "Une autorisation donnée à un groupe",
+   "Une parole ou un geste qui montre un désaccord"
+  ]
+ },
+ {
+  "ligne": 66,
+  "question": "Qu’est-ce qu’une pression ?",
+  "answer": 1,
+  "feedback": "Insister pour forcer un accord est une pression : le choix n’est plus libre.",
+  "options": [
+   "Un comportement qui cherche à forcer une personne à accepter",
+   "Une proposition que l’on peut refuser",
+   "Une question posée sans insister",
+   "Un temps laissé pour réfléchir"
+  ]
+ },
+ {
+  "ligne": 67,
+  "question": "Quel adulte peut être considéré comme un adulte de confiance ?",
+  "answer": 2,
+  "feedback": "Un adulte de confiance écoute, aide et protège ; il n’a pas à promettre de tout garder secret.",
+  "options": [
+   "Un adulte qui garde toujours tous les secrets",
+   "Un adulte capable d’écouter, d’aider et de protéger un enfant",
+   "Un adulte qui impose toutes les décisions",
+   "Un adulte qui ne parle jamais aux enfants"
+  ]
+ },
+ {
+  "ligne": 68,
+  "question": "Pourquoi faut-il demander l’accord avant une photo ?",
+  "answer": 3,
+  "feedback": "L’accord de chaque personne est nécessaire : celui du groupe ne remplace pas celui de chacun.",
+  "options": [
+   "Parce qu’une photo est toujours interdite",
+   "Parce que seuls les adultes peuvent poser la question",
+   "Parce que chacun décide s’il accepte d’être photographié",
+   "Parce que tous les amis doivent accepter ensemble"
+  ]
+ },
+ {
+  "ligne": 69,
+  "question": "Zoé baisse les yeux et ne répond pas à Tom. Que doit comprendre Tom ?",
+  "answer": 4,
+  "feedback": "Le silence et l’hésitation ne signifient pas oui : Tom doit attendre un accord clair.",
+  "options": [
+   "Zoé est forcément d’accord",
+   "Zoé laisse les autres décider pour elle",
+   "Zoé accepte si elle ne dit pas non",
+   "Zoé n’a pas donné d’accord clair"
+  ]
+ },
+ {
+  "ligne": 70,
+  "question": "Pourquoi Sami peut-il refuser de donner la main dans un jeu ?",
+  "answer": 1,
+  "feedback": "Un refus doit être respecté même sans explication ; le jeu peut être adapté.",
+  "options": [
+   "Parce que chacun peut fixer ses limites sans devoir se justifier",
+   "Parce qu’il a le droit de décider des règles pour tous",
+   "Parce que le jeu doit forcément être annulé",
+   "Parce qu’il doit convaincre ses camarades"
+  ]
+ },
+ {
+  "ligne": 71,
+  "question": "Une élève accepte un geste puis change d’avis. Que faut-il faire ?",
+  "answer": 2,
+  "feedback": "On peut changer d’avis à tout moment : l’accord initial n’oblige pas à continuer.",
+  "options": [
+   "Lui rappeler qu’elle avait dit oui",
+   "Respecter son nouveau choix immédiatement",
+   "Continuer jusqu’à la fin de l’activité",
+   "Lui demander de donner une bonne raison"
+  ]
+ },
+ {
+  "ligne": 72,
+  "question": "Pourquoi la phrase « Si tu refuses, je ne suis plus ton ami » pose-t-elle problème ?",
+  "answer": 3,
+  "feedback": "Menacer de rompre une amitié est du chantage ; l’accord obtenu ne serait pas libre.",
+  "options": [
+   "Elle demande poliment un avis",
+   "Elle respecte la liberté de choisir",
+   "Elle utilise une menace pour obtenir un accord",
+   "Elle donne du temps pour réfléchir"
+  ]
+ },
+ {
+  "ligne": 73,
+  "question": "Pourquoi un « oui » obtenu après de longues insistances ne suffit-il pas ?",
+  "answer": 4,
+  "feedback": "Un accord donné pour faire cesser l’insistance n’est pas un choix libre.",
+  "options": [
+   "Parce qu’un oui doit toujours être écrit",
+   "Parce qu’on ne peut jamais accepter une proposition",
+   "Parce que seul un adulte peut dire oui",
+   "Parce que la personne peut avoir accepté pour faire cesser la pression"
+  ]
+ },
+ {
+  "ligne": 74,
+  "question": "Un camarade veut te prendre en photo pendant une sortie. Quelle réponse respecte tes limites ?",
+  "answer": 1,
+  "feedback": "Chacun peut exprimer librement son accord ou son refus pour une photo.",
+  "options": [
+   "Dire si tu acceptes ou refuses, sans être forcé",
+   "Accepter pour ne pas gêner le groupe",
+   "Laisser le photographe choisir",
+   "Répondre oui même si tu hésites"
+  ]
+ },
+ {
+  "ligne": 75,
+  "question": "Un ami refuse une accolade. Comment réagir ?",
+  "answer": 2,
+  "feedback": "Même entre amis, les limites personnelles doivent être respectées.",
+  "options": [
+   "Le serrer dans ses bras pour le rassurer",
+   "Accepter son refus sans insister",
+   "Lui demander plusieurs fois pourquoi",
+   "Demander à ses amis de le convaincre"
+  ]
+ },
+ {
+  "ligne": 76,
+  "question": "Jade prête son téléphone seulement après de nombreuses demandes. Quel est le problème ?",
+  "answer": 3,
+  "feedback": "Jade finit par céder à l’insistance : cela ne prouve pas un consentement libre.",
+  "options": [
+   "Elle a forcément changé d’avis avec plaisir",
+   "Elle devait prêter son téléphone à un camarade",
+   "Son accord peut venir de la pression et non d’un choix libre",
+   "Elle a donné son accord dès la première demande"
+  ]
+ },
+ {
+  "ligne": 77,
+  "question": "Léo confie à Maya un secret qui lui fait peur. Quelle action est la plus protectrice ?",
+  "answer": 4,
+  "feedback": "Un secret qui fait peur ne doit pas être gardé : un adulte de confiance peut aider.",
+  "options": [
+   "Promettre de ne jamais en parler à personne",
+   "Raconter le secret à toute la classe",
+   "Attendre sans rien faire que la peur disparaisse",
+   "L’écouter et l’aider à en parler à un adulte de confiance"
+  ]
+ },
+ {
+  "ligne": 78,
+  "question": "Le premier adulte n’écoute pas Maya et Léo. Que peuvent-ils faire ?",
+  "answer": 1,
+  "feedback": "Si un adulte n’aide pas, il faut continuer à chercher de l’aide auprès d’un autre.",
+  "options": [
+   "S’adresser à un autre adulte jusqu’à être entendus",
+   "Renoncer définitivement à demander de l’aide",
+   "Raconter le secret à tous leurs camarades",
+   "Se convaincre que la situation n’est pas grave"
+  ]
+ },
+ {
+  "ligne": 79,
+  "question": "Nina dit : « Entre amis, inutile de demander avant une photo. » Quelle idée corrige cette erreur ?",
+  "answer": 2,
+  "feedback": "Même entre amis, il faut vérifier l’accord : les limites peuvent être différentes.",
+  "options": [
+   "Tous les amis acceptent automatiquement les photos",
+   "L’amitié ne remplace pas l’accord de chaque personne",
+   "Un accord est nécessaire seulement avec les inconnus",
+   "Une photo est permise dès que le groupe est d’accord"
+  ]
+ },
+ {
+  "ligne": 80,
+  "question": "Maëlle dit oui après avoir été menacée de perdre une amitié. Qu’en conclure ?",
+  "answer": 3,
+  "feedback": "Le chantage empêche un choix libre, même si la personne finit par dire oui.",
+  "options": [
+   "Le oui rend la menace acceptable",
+   "L’accord est valable car elle a parlé",
+   "Ce oui n’est pas un consentement libre",
+   "L’amitié oblige à accepter"
+  ]
+ },
+ {
+  "ligne": 81,
+  "question": "Une personne subit une violence et n’a pas réussi à dire non. Quelle affirmation est juste ?",
+  "answer": 4,
+  "feedback": "La responsabilité de la violence n’appartient jamais à la personne qui la subit.",
+  "options": [
+   "Elle aurait dû dire non plus fort",
+   "Elle partage la responsabilité avec l’auteur",
+   "Son silence rend la violence acceptable",
+   "Elle n’est pas responsable de la violence qu’elle subit"
+  ]
+ },
+ {
+  "ligne": 82,
+  "question": "Qu’est-ce qu’une donnée personnelle ?",
+  "answer": 1,
+  "feedback": "Un nom, une photo ou une adresse peuvent permettre de reconnaître quelqu’un : ce sont des données personnelles.",
+  "options": [
+   "Une information qui permet de reconnaître une personne",
+   "Une règle commune à tous les sites",
+   "Une information toujours fausse",
+   "Un message que personne ne peut lire"
+  ]
+ },
+ {
+  "ligne": 83,
+  "question": "Que signifie protéger sa vie privée ?",
+  "answer": 2,
+  "feedback": "La vie privée concerne ce que nous ne souhaitons pas rendre public.",
+  "options": [
+   "Publier tout ce qui concerne sa famille",
+   "Choisir les informations personnelles que l’on ne rend pas publiques",
+   "Partager ses mots de passe avec ses amis",
+   "Ne jamais utiliser un appareil numérique"
+  ]
+ },
+ {
+  "ligne": 84,
+  "question": "Qu’est-ce qu’une trace numérique ?",
+  "answer": 3,
+  "feedback": "Nos activités numériques peuvent laisser des informations : ce sont des traces numériques.",
+  "options": [
+   "Une panne de connexion",
+   "Une photo imprimée sans ordinateur",
+   "Une information laissée en utilisant un appareil ou Internet",
+   "Une règle affichée dans une classe"
+  ]
+ },
+ {
+  "ligne": 85,
+  "question": "Quel droit permet de décider si notre photo peut être publiée ?",
+  "answer": 4,
+  "feedback": "Le droit à l’image permet de décider si notre image peut être photographiée ou publiée.",
+  "options": [
+   "Le droit de choisir un mot de passe",
+   "Le droit de lire des articles",
+   "Le droit de posséder un téléphone",
+   "Le droit à l’image"
+  ]
+ },
+ {
+  "ligne": 86,
+  "question": "Qu’appelle-t-on la source d’une information ?",
+  "answer": 2,
+  "feedback": "La source indique d’où vient une information. La connaître aide à la vérifier.",
+  "options": [
+   "Le nombre de commentaires reçus",
+   "La personne, le document ou le site à son origine",
+   "La couleur de la page",
+   "Le nombre de partages"
+  ]
+ },
+ {
+  "ligne": 87,
+  "question": "Qu’est-ce que le cyberharcèlement ?",
+  "answer": 3,
+  "feedback": "Le cyberharcèlement correspond à des violences répétées utilisant des outils numériques.",
+  "options": [
+   "Une panne répétée de tablette",
+   "Un désaccord isolé pendant un jeu",
+   "Des violences répétées au moyen d’outils numériques",
+   "Une recherche d’informations sur Internet"
+  ]
+ },
+ {
+  "ligne": 88,
+  "question": "Pourquoi faut-il demander l’accord avant de publier la photo d’un camarade ?",
+  "answer": 4,
+  "feedback": "Le droit à l’image s’applique aussi sur Internet : l’accord de la personne est nécessaire.",
+  "options": [
+   "Parce que toute photo est forcément fausse",
+   "Parce que seules les photos de groupe sont interdites",
+   "Parce que les amis décident à sa place",
+   "Parce qu’il a le droit de décider de la publication de son image"
+  ]
+ },
+ {
+  "ligne": 89,
+  "question": "Pourquoi supprimer une publication ne suffit-il pas toujours ?",
+  "answer": 1,
+  "feedback": "Même après une suppression, des captures ou des partages peuvent continuer à circuler.",
+  "options": [
+   "Parce que des copies peuvent déjà avoir été enregistrées ou partagées",
+   "Parce qu’une publication supprimée devient automatiquement publique",
+   "Parce que seuls les adultes peuvent supprimer une photo",
+   "Parce qu’Internet efface toutes les copies en même temps"
+  ]
+ },
+ {
+  "ligne": 90,
+  "question": "Pourquoi un compte privé ne permet-il pas de tout publier ?",
+  "answer": 3,
+  "feedback": "Un compte privé limite l’accès, mais ne garantit pas qu’un contenu restera entre amis.",
+  "options": [
+   "Parce qu’un compte privé est visible par tout le monde",
+   "Parce qu’il ne permet pas de publier de vidéos",
+   "Parce que ses abonnés peuvent copier et transmettre un contenu",
+   "Parce qu’il dispense de respecter le droit à l’image"
+  ]
+ },
+ {
+  "ligne": 91,
+  "question": "Pourquoi vérifier l’auteur et la date d’un article ?",
+  "answer": 4,
+  "feedback": "Identifier l’auteur, la date et la source aide à vérifier une information.",
+  "options": [
+   "Pour savoir combien de personnes l’ont aimé",
+   "Pour le partager sans le lire",
+   "Pour rendre automatiquement l’article vrai",
+   "Pour mieux juger si l’information est fiable"
+  ]
+ },
+ {
+  "ligne": 92,
+  "question": "Pourquoi faut-il garder son mot de passe secret ?",
+  "answer": 1,
+  "feedback": "Un mot de passe secret et difficile à deviner aide à protéger ses données.",
+  "options": [
+   "Pour protéger l’accès à ses informations et à son compte",
+   "Pour obtenir davantage de commentaires",
+   "Pour que ses camarades puissent se connecter",
+   "Pour que les publications disparaissent"
+  ]
+ },
+ {
+  "ligne": 93,
+  "question": "Pourquoi commenter une photo humiliante peut-il aggraver la situation ?",
+  "answer": 2,
+  "feedback": "Partager ou commenter un contenu humiliant peut accroître sa diffusion et blesser la personne.",
+  "options": [
+   "Parce que tout commentaire efface la photo",
+   "Parce que cela peut contribuer à la diffusion et aux moqueries",
+   "Parce que commenter protège toujours la victime",
+   "Parce que la photo devient automatiquement privée"
+  ]
+ },
+ {
+  "ligne": 94,
+  "question": "Clara accepte une photo souvenir mais refuse sa publication. Que faut-il faire ?",
+  "answer": 4,
+  "feedback": "Accepter d’être photographié ne signifie pas accepter que l’image soit publiée.",
+  "options": [
+   "Publier la photo seulement dans un groupe privé",
+   "Publier puisque Clara a posé pour la photo",
+   "Demander uniquement aux autres personnes présentes",
+   "Respecter son refus et ne pas publier la photo"
+  ]
+ },
+ {
+  "ligne": 95,
+  "question": "Une vidéo montre des camarades et une enveloppe avec une adresse. Quel choix est prudent ?",
+  "answer": 1,
+  "feedback": "Il faut protéger les données personnelles et respecter le droit à l’image avant toute publication.",
+  "options": [
+   "Ne pas publier avant de protéger les informations privées et de demander les accords",
+   "Publier car seuls des amis verront la vidéo",
+   "Publier puis demander les accords plus tard",
+   "Ajouter une musique pour cacher l’adresse"
+  ]
+ },
+ {
+  "ligne": 96,
+  "question": "Un message anonyme annonce une fermeture d’un mois ; le site officiel annonce une fermeture de trois heures. Que privilégier ?",
+  "answer": 2,
+  "feedback": "Une source identifiable et datée est plus vérifiable qu’une alerte anonyme sans preuve.",
+  "options": [
+   "Le message le plus partagé",
+   "L’information datée et identifiable du site officiel",
+   "Le message le plus alarmant",
+   "Le premier message reçu"
+  ]
+ },
+ {
+  "ligne": 97,
+  "question": "Lina reçoit une offre de cadeau demandant son adresse et son mot de passe. Que faire ?",
+  "answer": 3,
+  "feedback": "Une demande de données personnelles accompagnée d’une urgence doit alerter : on ne répond pas et on demande de l’aide.",
+  "options": [
+   "Envoyer seulement son adresse",
+   "Répondre vite avant la fin du délai",
+   "Ne rien transmettre, garder une preuve et prévenir un adulte",
+   "Transmettre le message à tous ses amis"
+  ]
+ },
+ {
+  "ligne": 98,
+  "question": "Une photo moqueuse de Sam circule. Quel comportement aide vraiment Sam ?",
+  "answer": 1,
+  "feedback": "Ne pas participer à la diffusion, soutenir Sam et alerter un adulte sont des gestes protecteurs.",
+  "options": [
+   "Ne pas relayer, conserver une preuve, signaler et prévenir un adulte",
+   "Partager la photo pour expliquer qu’elle est méchante",
+   "Ajouter un commentaire amusant",
+   "Attendre que Sam règle seul la situation"
+  ]
+ },
+ {
+  "ligne": 99,
+  "question": "Une photo a été prise avec l’accord d’une personne. Que peut-on en conclure ?",
+  "answer": 2,
+  "feedback": "L’accord pour prendre une photo et l’accord pour la publier sont deux décisions différentes.",
+  "options": [
+   "On peut la publier sur un compte privé sans demander",
+   "Il faut encore son accord avant de la publier",
+   "On peut la partager si elle est drôle",
+   "On peut la publier si les autres sont d’accord"
+  ]
+ },
+ {
+  "ligne": 100,
+  "question": "Une information a été partagée 2 600 fois. Que prouve ce nombre ?",
+  "answer": 3,
+  "feedback": "Le nombre de partages ne prouve pas la fiabilité : il faut examiner la source et les preuves.",
+  "options": [
+   "Qu’elle a été vérifiée par un organisme officiel",
+   "Que son auteur est connu",
+   "Qu’elle a beaucoup circulé, pas qu’elle est vraie",
+   "Que sa date de publication est exacte"
+  ]
+ },
+ {
+  "ligne": 101,
+  "question": "Une personne subit des moqueries répétées en ligne. Qui est responsable de ces violences ?",
+  "answer": 4,
+  "feedback": "Une victime de cyberviolence n’en est jamais responsable. Elle doit pouvoir être aidée.",
+  "options": [
+   "La victime parce qu’elle utilise Internet",
+   "La victime si elle n’a pas bloqué assez vite",
+   "Tous les élèves qui possèdent un téléphone",
+   "Les personnes qui commettent les violences, jamais la victime"
+  ]
+ }
+]
