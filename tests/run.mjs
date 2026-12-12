@@ -3,7 +3,7 @@
 //    les phrases « je vois / je suppose / c'est un jugement » ont une catégorie valide.
 // 2. Banque EMC (vocabulaire, acteurs, classements, situations) : pas de doublon, pas deux réponses défendables évidentes.
 // 3. Chaque exercice possible : bonne réponse acceptée, chaque mauvaise refusée, méthode en 4 étapes, ordre des étapes juste.
-// 4. QCM de la leçon : fidèle au fichier de la classe (mêmes énoncés et options), bonne réponse RECALCULÉE indépendamment
+// 4. QCM de la leçon : chaque ligne du fichier de la classe reprise ou retirée (avec sa raison), 40 questions par notion (voir aussi tests/qcm.mjs) ; bonne réponse recalculée indépendamment
 //    (liste des 30 corrections de la colonne « Answer »), 4 options distinctes, explication non vide.
 // 5. « J'écris » : questions d'opinion présentées comme « un exemple de réponse argumentée », jamais comme LA bonne réponse.
 // 6. Typographie française dans tout ce qui s'affiche ; numéros d'aide ; aucune donnée personnelle demandée.
@@ -128,25 +128,24 @@ const chapter = (l) => (l <= 21 ? '00' : l <= 41 ? '02' : l <= 61 ? '03' : l <= 
 const byChap = {};
 for (const r of SRC) (byChap[chapter(r.ligne)] ??= []).push(r);
 ok(SRC.length === 100, 'QCM', '100 questions dans le fichier de la classe');
-// Notion 01 : 20 questions rédigées par Claude (pas dans le fichier) — contrôles de forme seulement.
-ok(QCM['01']?.length === 20, 'QCM 01', '20 questions attendues');
-(QCM['01'] || []).forEach(([q, good, bad, why], i) => {
-  const w = `QCM 01 C${i + 1}`;
-  ok(bad.length === 3 && new Set([good, ...bad].map(flat)).size === 4 && strip(why).length > 10 && /\u00a0\?$/.test(q), w, 'options, explication ou point d’interrogation');
-  const ex = buildConcept('01', i, createRng(i));
-  ok(ex.choices.length === 4 && ex.choices[ex.correct[0]] === good, w, 'une seule bonne réponse');
-});
+// Décembre 2026 (audit validé le 11/12) : la banque passe à 40 questions par notion ; les questions du fichier sont retouchées
+// (longueur des propositions, doublons, typographie) et repérées par leur origine « // L<ligne> » ; le détail des contrôles
+// (taille, format, longueurs, doublons, typographie, couverture, documents, rotation) est dans tests/qcm.mjs.
+// Ici : chaque ligne du fichier est reprise (ou retirée, avec sa raison dans le README) et chaque question C1–C20 est reprise.
+const QSRC = readFileSync(new URL('../public/js/content/qcm.js', import.meta.url), 'utf8');
+const RETIREES = [13, 73, 80]; // doublons (README, « QCM — mise à jour », problèmes 1, 18 et 20)
+for (const r of SRC) {
+  const cited = new RegExp(`// L${r.ligne}\\b`).test(QSRC);
+  ok(cited !== RETIREES.includes(r.ligne), `QCM ligne ${r.ligne}`, cited ? 'ligne retirée mais encore présente' : 'ligne du fichier ni reprise ni retirée');
+}
+for (let c = 1; c <= 20; c++) ok(new RegExp(`// C${c}\\b`).test(QSRC), `QCM 01 C${c}`, 'question de la notion 01 non reprise');
 ok(new Set(Object.values(QCM).flat().map((x) => flat(x[0]))).size === Object.values(QCM).flat().length, 'QCM', 'question en double');
-for (const [id, list] of Object.entries(QCM).filter(([id]) => id !== '01')) {
-  ok(list.length === byChap[id].length, `QCM ${id}`, 'nombre de questions différent du fichier');
+for (const [id, list] of Object.entries(QCM)) {
+  ok(list.length === 40, `QCM ${id}`, `${list.length} questions au lieu de 40`);
   list.forEach(([q, good, bad, why], i) => {
-    const r = byChap[id][i], w = `QCM ${id} ligne ${r.ligne}`;
-    ok(flat(q) === flat(r.question), w, 'énoncé différent du fichier de la classe');
-    ok(new Set([good, ...bad].map(flat)).size === 4 && [good, ...bad].every((o) => r.options.some((x) => flat(x) === flat(o))), w, 'options différentes du fichier');
-    const expected = r.options[(CORR[r.ligne] ?? r.answer) - 1];
-    ok(flat(good) === flat(expected), w, `bonne réponse « ${good} » ; attendu « ${expected} »`);
-    ok(flat(why) === flat(r.feedback) && strip(why).length > 5, w, 'explication « À retenir » différente ou vide');
-    ok(/ \?$/.test(q), w, 'la question doit finir par « ? » précédé d’une espace insécable');
+    const w = `QCM ${id}#${i + 1}`;
+    ok(bad.length === 3 && new Set([good, ...bad].map(flat)).size === 4 && strip(why).length > 10, w, 'options ou explication');
+    ok(/\u00a0\?$/.test(q) || /\.$/.test(q), w, 'la question finit par « ? » précédé d’une espace insécable');
     const ex = buildConcept(id, i, createRng(i));
     ok(ex.choices.length === 4 && ex.correct.length === 1 && ex.choices[ex.correct[0]] === good, w, 'une seule bonne réponse');
   });

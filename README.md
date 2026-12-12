@@ -9,7 +9,7 @@ Application web d’entraînement en **enseignement moral et civique** pour le C
 ## Les 4 modes
 
 - **Apprendre** : choix d’une ou plusieurs notions → *Je retiens* (« Je réfléchis : une situation » avec l’image du mémo, « En bref », « Ce que je retiens », les notions clés, « Qui peut aider ? », « À retenir », « Besoin d’aide ? » pour les thèmes sensibles, « Attention au piège ! ») → *Ma méthode* (les 6 ou 7 étapes du mémo) → *Exemple guidé* (raisonnement en 4 étapes) → *À toi de jouer* (5 exercices, coup de pouce, 2 essais, correction, puis 1 tâche « J’écris »).
-- **Réviser** : les QCM de la classe (fichier `QCM.xlsx`, 20 par notion), « À retenir » après chaque réponse, bilan. Pour la notion 01 (débats), absente du fichier : 20 questions rédigées par Claude à ta demande (à valider).
+- **Réviser** : 40 QCM par notion (240 en tout), « À retenir » après chaque réponse, bilan. Les questions jamais vues ou vues il y a le plus longtemps passent d’abord (voir « QCM — mise à jour »). Quand une question s’appuie sur l’image de la leçon, sa miniature s’affiche au-dessus ; on la touche pour l’agrandir.
 - **S’entraîner** : séries adaptatives (≥ 80 % → niveau suivant, < 50 % → niveau précédent), réglage **Supports**, réglage **J’écris** (sans / avec 1 tâche sur 5 / seulement), chrono facultatif (jamais sur une tâche d’écriture), bilan, « Refaire mes erreurs ».
 - **En classe (TNI)** : plein écran. Le support s’affiche une seule fois, en grand ; les questions des niveaux 1, 2 et 3 sont côte à côte, sur le même support. Modes « Situations, images et leçon », « QCM de la leçon », « Débat et J’écris ». Minuteur, auto-réponse, son, lien de séance, ressources du manuel (🎬, touche R), récapitulatif imprimable.
 
@@ -132,14 +132,14 @@ public/
   js/content/notions.js  leçons (mémos), méthodes, exemples guidés, numéros d’aide
   js/content/emc.js      banque : notions clés, acteurs, classements, situations « Que faire ? »
   js/content/docs.js     supports (images, dialogues, textes, messages, points de vue) et leurs questions
-  js/content/qcm.js      QCM de la classe (QCM.xlsx), bonnes réponses recalculées
+  js/content/qcm.js      QCM : 40 par notion (origine L<ligne> du fichier, C1–C20, N1… ajoutées), rotation, miniatures
   js/content/ecrit.js    « J’écris » : savoir-faire du mémo, débats, avis, plans d’action
   js/content/ressources.js liens du manuel
   js/gen/emc.js          fabriques d’exercices ; gen/n00.js … n05.js (un par notion) ; gen/index.js (registre, niveaux, paliers)
   js/gen/ecrit.js        une tâche « J’écris » aux 3 niveaux, étoiles
   js/session.js, store.js, ui.js, lib.js (dont typo()), zoom.js, prof.js, coffre.js (espace enseignant : étape 2)
 tools/  bundle.mjs (aperçu en un seul fichier), polices.mjs, chiffrer.mjs, verifier.mjs
-tests/  run.mjs (Node), e2e.py (navigateur), qcm-source.json (extraction du fichier QCM.xlsx)
+tests/  run.mjs (Node), qcm.mjs (banque de QCM), e2e.py (navigateur), e2e_qcm.py (QCM au TNI), qcm-source.json (extraction du fichier QCM.xlsx)
 ```
 
 **Ajouter une notion** : ses données dans `content/emc.js`, ses supports dans `content/docs.js` (et `assets/docs/`), sa leçon, sa méthode et son exemple guidé dans `content/notions.js`, ses QCM dans `content/qcm.js`, ses tâches dans `content/ecrit.js` ; créer `gen/nXX.js` (sur le modèle de `n00.js`) et l’inscrire dans `gen/index.js`. Puis `npm test` et `npm run test:navigateur`.
@@ -149,7 +149,7 @@ tests/  run.mjs (Node), e2e.py (navigateur), qcm-source.json (extraction du fich
 `npm test` (Node) contrôle :
 - **les supports** : image présente, description, légende ; 3 pièges distincts par question ; au moins 2 niveaux par support (pour le TNI) ; une réponse « d’après la légende » est bien dans la légende ; une citation donnée en réponse existe bien dans le dialogue ; au moins 2 phrases « je vois », « je suppose » et « c’est un jugement » par image ;
 - **tous les exercices possibles** (470) : bonne réponse acceptée, chaque mauvaise refusée, une seule bonne proposition, propositions distinctes, messages ciblés bien alignés, raisonnement en 4 étapes. L’ordre des étapes est **recalculé** à partir de la méthode de la leçon ;
-- **les QCM** : énoncés, options et explications identiques au fichier de la classe ; bonne réponse vérifiée question par question, avec la liste des 30 corrections ; 4 options distinctes ;
+- **les QCM** : chaque ligne du fichier de la classe reprise (« // L<ligne> ») ou retirée (L13, L73, L80) ; liste des 30 corrections de la colonne « Answer » ; `tests/qcm.mjs` contrôle la taille, le tiers de vocabulaire, le format, les longueurs, les doublons, la typographie, les « Indice », les documents affichés, la couverture des mots-clés, les noms propres et la rotation ; `npm run test:qcm` affiche les 240 questions au TNI ;
 - **« J’écris »** : les 7 questions de débat recopiées mot pour mot du manuel ; une question d’opinion est toujours présentée comme « Un exemple de réponse argumentée » et contient une raison (« parce que ») ; 3 paragraphes distincts ; étoiles bien évaluées ;
 - **la typographie** de tout ce qui s’affiche : apostrophe courbe, espace insécable avant ? ! ; : et dans « », ordinaux en exposant (1ᵉʳ, 5ᵉ, XXᵉ) ;
 - les numéros d’aide, l’encadré « Besoin d’aide ? » des thèmes sensibles, l’absence de « Net Écoute » (devenu le 3018) ;
@@ -157,7 +157,7 @@ tests/  run.mjs (Node), e2e.py (navigateur), qcm-source.json (extraction du fich
 
 `npm run test:navigateur` (Python + Playwright) parcourt les 4 modes sur **téléphone** (390 × 844), **portable** (1280 × 800), **fenêtre** (1200 × 650) et **TNI** (1920 × 1080). Il vérifie : aucune erreur JavaScript, aucun fichier manquant, aucun débordement, un bouton pour continuer ou quitter toujours atteignable, aucun défilement et aucune image coupée au TNI, aucun texte sous 16 px en En classe sur ordinateur, texte lisible sur téléphone, focus visible, contrastes. Il vérifie aussi deux séances de suite, le zoom (clic, +, Échap, loupe, touche Z) et les ressources (🎬, touche R).
 
-**Dernier passage (étapes 2 et 3)** : voir « Résultats des tests » en fin de fichier.
+**Dernier passage (QCM, 11/12)** : voir « Résultats des tests » en fin de fichier.
 
 ## À valider par l’enseignante
 
@@ -209,6 +209,35 @@ Pour chaque cas : le choix appliqué, et l’autre possibilité. Réponds par ex
 23. **Titres ajoutés** quand l’étude n’en a pas : 20 « Droit ou devoir ? », 23 « La laïcité à l’école », 25 « Hugo et le livre abîmé », 30, 40, 50 « Le mot qui convient ». *Autre* : pas de titre.
 24. **Netteté des supports** : les images du manuel sont réduites à 1 150 px de large (au plus 195 mm imprimés à 150 ppp), pour que l’aperçu tienne sous la limite de 16 Mo. Les supports très chargés en texte (24, 41…) restent lisibles, mais un peu petits sur le BEX. *Autre* : garder la pleine résolution (jusqu’à 2 048 px) sur ton site ; l’aperçu de claude.ai n’aurait alors plus que quelques exercices.
 
+## QCM — mise à jour (11 décembre 2026)
+
+Audit validé par l’enseignante le 11/12 (« ok pour tout » : problèmes 1 à 24, P1 à P9 ; documents : option P6-a, les 6 images des leçons). Modèle : appli Géographie CM2 (`content/qcm.js`, `store.js`, `tests/qcm.mjs`, `tests/e2e_qcm.py`).
+
+| Notion | Questions | Vocabulaire (v) | Exemples (e) | dont avec image | Connaissance | Reprises du fichier / C | Nouvelles (N) |
+|---|---|---|---|---|---|---|---|
+| 00 Conflits et messages clairs | 40 | 15 | 12 | 3 (d00-cour) | 13 | 18 | 22 |
+| 01 Débats à visée philosophique | 40 | 16 | 10 | 3 (d01-debat) | 14 | 20 C + L20 | 19 |
+| 02 Droits et devoirs de l’enfant | 40 | 15 | 12 | 3 (d02-mairie) | 13 | 20 | 20 |
+| 03 Égalité, respect et discriminations | 40 | 16 | 14 | 3 (d03-cour) | 10 | 20 | 20 |
+| 04 Respect du corps, consentement | 40 | 14 | 15 | 3 (d04-bisou) | 11 | 18 | 22 |
+| 05 Citoyenneté numérique | 40 | 15 | 13 | 3 (d05-photo) | 12 | 20 | 20 |
+| **Total** | **240** | **91 (38 %)** | **76** | **18** | **73** | **117** | **123** |
+
+**Ce qui a changé**
+- **Format** : chaque question a un 5ᵉ champ « type » (`'v'` vocabulaire, `'e'` exemple, `''` connaissance) et, si besoin, un 6ᵉ champ « document » (image de la leçon). Les exemples donnent leur preuve : l’explication commence par « Indice : … ».
+- **Bonne réponse jamais trahie par sa longueur** : au plus 10 % plus longue que la plus longue des mauvaises ; elle n’est la plus longue que dans 23 questions sur 240 (10 %), contre 83 % avant. Presque toutes les questions reprises ont donc été retouchées (marquées « retouchée »).
+- **Vocabulaire** : au moins un tiers par notion, posé dans les deux sens (le mot → sa définition, la définition → le mot) et étendu aux mots des « En bref », des pièges et de la méthode (médiateur, s’interposer, ressenti, nuancer, reformuler, sanction, privilège, solidarité, chantage, hésiter, signaler, bloquer…).
+- **Images** : 3 questions par notion sur l’image de la leçon. Réviser : miniature au-dessus de la question, touchée elle s’ouvre en grand ; TNI : miniature à gauche des propositions, touche Z pour l’agrandir, Échap pour la refermer. Les supports écrits (dialogues, règlement, messages) sont décrits en mots dans l’énoncé.
+- **Rotation** (`store.js`) : chaque question proposée est notée dans le navigateur avec un simple compteur de séries (aucune donnée personnelle) ; les questions jamais vues ou vues il y a le plus longtemps passent d’abord, l’ordre est tiré au hasard. 4 séries de 10 passent les 40 questions d’une notion.
+- **Corrections de l’audit appliquées** : 1 L13 retirée (doublon de L17) · 2 L18 « Présenter des excuses sans rien réparer » · 3 L20 déplacée en 01 · 4 L21 « Quelle est la deuxième étape du message clair ? » · 5 à 10 C1, C13, C15, C17, C18, C20 réécrites · 11 L26 définition de la leçon · 12 L35 « décider seuls du règlement de l’école » · 13 L40 « l’avis est écouté et pris en compte » · 14 L41 « Le vote est secret » · 15 L56 préjugé sur un nouvel élève · 16 L60 moqueries sur les lunettes de Rose · 17 L68 accord avant un geste · 18 L73 retirée · 19 L78 situation complète · 20 L80 retirée · 21 L82, L84, L86, L87 mauvaises réponses voisines du vocabulaire · 22 L90 reformulée · 23 L99 question sur le droit à l’image · 24 L100 « 2 600 » avec espace insécable. Typographie du fichier (apostrophes courbes de la notion 01) corrigée.
+- **Numéros d’aide** (3018 : gratuit, anonyme, confidentiel, 7 jours sur 7 de 9 h à 23 h ; 119 : gratuit, confidentiel, 24 h sur 24, absent de la facture ; 17 ou 112) : vérifiés le 11/12 sur info.gouv.fr et solidarites.gouv.fr, conformes aux encadrés des leçons.
+
+**Fichiers modifiés** : `public/js/content/qcm.js` (banque), `public/js/store.js` (rotation : `conceptSeen`, `markConceptSeen`), `public/js/classroom.js` (une ligne : miniature à gauche des propositions au TNI), `public/css/style.css` (miniatures ; image agrandie à la taille de l’écran quand elle est ouverte depuis un QCM), `tests/qcm.mjs` et `tests/e2e_qcm.py` (nouveaux), `tests/run.mjs` (section QCM adaptée), `package.json` (`npm test` lance aussi `tests/qcm.mjs` ; `npm run test:qcm`), `README.md`.
+
+**À signaler (appli des élèves)** : les 6 images des leçons sont petites (environ 300 px de large, recadrées dans les mémos, sans meilleure source). Pour qu’elles s’ouvrent « en grand » depuis un QCM, une règle CSS les étire à la taille de l’écran du zoom, seulement quand une question à image est affichée (`body:has(.qdoc)`) : le zoom des leçons et des exercices n’est pas changé. L’image agrandie est un peu floue de près ; une version plus grande des illustrations (si tu les as) la rendrait nette.
+
+**À valider (QCM)** : les 123 nouvelles questions (N1… dans `content/qcm.js`), les retouches des 117 questions reprises (mauvaises réponses rallongées ou remplacées, bonnes réponses raccourcies, « Indice » ajoutés), les 18 questions sur les images, et les prénoms inventés des situations.
+
 ## Décisions validées
 
 - Code couleur de l’EMC : gris clair (09/12).
@@ -216,6 +245,7 @@ Pour chaque cas : le choix appliqué, et l’autre possibilité. Réponds par ex
 - Notion 01 : ajouter 20 QCM (09/12).
 - Convention internationale des droits de l’enfant : citer le document de l’UNICEF fourni par l’enseignante (09/12).
 - Symboles de la République : traités dans le projet « Journée de la laïcité » et en histoire, pas dans cette appli ; liens éventuels plus tard (09/12).
+- QCM (11/12) : audit validé (« ok pour tout ») : 40 questions par notion, un tiers de vocabulaire au moins, rotation, 3 questions par notion sur l’image de la leçon (option P6-a), corrections 1 à 24 appliquées.
 - Sources et supports (manuel, mémos, images, fichier QCM, progression) : tous créés par l’enseignante, qui en est l’autrice ; ils respectent le cadre légal et peuvent être repris dans l’appli et dans l’espace enseignant (09/12). Les liens externes (Lumni, YouTube, UNICEF…) restent de simples liens, rien n’est copié.
 - Cas litigieux de l’étape 1 (09/12) : 1 recalcul validé (« je te fais confiance ») ; 2, 3, 4 ok ; 5 : le 3018 seul (numéro officiel) ; 6, 9, 10, 11, 12 ok. Tous tranchés.
 
@@ -223,4 +253,5 @@ Pour chaque cas : le choix appliqué, et l’autre possibilité. Réponds par ex
 
 - **Étape 1 (09/12, avec les polices, les QCM de la notion 01 et la Convention)** : `npm test` → **30 531 contrôles, 0 échec** · `npm run test:navigateur` → **3 835 contrôles, 0 problème** (téléphone, portable, fenêtre 1200 × 650, TNI).
 - **Étapes 2 et 3 (09/12, espace enseignant + BEX)** : `npm test` → **30 533 contrôles + 3 443 contrôles BEX, 0 échec** · `npm run test:navigateur` → **4 081 contrôles, 0 problème** (dont les 30 études projetées au TNI avec toutes les corrections : aucun défilement, texte ≥ 16 px) · `python3 tests/e2e_bex.py` → **1 817 contrôles, 0 erreur** (60 pages A4 paysage, versos juste après leur exercice, texte du recto ≥ 14 pt, images ≥ 150 ppp, aucun verso tronqué ; zoom des versos : ×2 → 1, ×1,5 → 18, ×1,25 → 9, ×1 → 2).
-- Exercices différents (niveaux 1 / 2 / 3) : 00 → 30 / 33 / 15 · 01 → 31 / 35 / 15 · 02 → 30 / 33 / 15 · 03 → 28 / 32 / 14 · 04 → 29 / 33 / 13 · 05 → 32 / 36 / 16 (470 en tout), plus 28 tâches « J’écris » × 3 niveaux et 120 QCM (100 de la classe + 20 pour la notion 01).
+- **QCM (11/12)** : `npm test` → **35 623 + 93 798 (QCM) + 3 443 (BEX) contrôles, 0 échec** · `npm run test:qcm` → **1 526 contrôles, 0 erreur** (240 questions au TNI, question puis réponse, sans défilement, texte ≥ 16 px ; 18 miniatures chargées, Z et Échap ; Réviser sur ordinateur et téléphone) · `npm run test:navigateur` → **4 081 contrôles, 0 problème** · `python3 tests/e2e_bex.py` → **1 817 contrôles, 0 erreur**.
+- Exercices différents (niveaux 1 / 2 / 3) : 00 → 30 / 33 / 15 · 01 → 31 / 35 / 15 · 02 → 30 / 33 / 15 · 03 → 28 / 32 / 14 · 04 → 29 / 33 / 13 · 05 → 32 / 36 / 16 (470 en tout), plus 28 tâches « J’écris » × 3 niveaux et 240 QCM (40 par notion).
